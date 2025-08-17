@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mozilla+Headline:wght@200..700&family=Outfit:wght@100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+*{
+  
+  cursor: none;
+}
+
+
+@theme{
+  --font-mozilla:"Mozilla Headline", sans-serif;
+  --font-lib:"Libertinus Sans", sans-serif;
+   --font-out: "Outfit", sans-serif;
+  --font-dance: "Dancing Script", cursive;
+  --font-pac: "Pacifico", cursive;
+  --font-robo: "Roboto", sans-serif;
+  --font-com: "Commissioner", sans-serif;
+  --font-lob: "Lobster Two", sans-serif;
+  --font-phil: "Philosopher", sans-serif;
+}
